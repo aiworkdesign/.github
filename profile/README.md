@@ -47,7 +47,13 @@ flowchart LR
 
 ## 交流与社区
 
-- 📱 **微信公众号**：搜索关注 **AI工作重构**（微信号：`aiworkdesign`），后台回复 **`FDE`** 获取读者技术交流群入口、企业级 AI 落地复盘与合作联系；
+- 📱 **微信公众号**：搜索或微信扫码关注 **AI工作重构**（微信号：`aiworkdesign`），后台回复 **`FDE`** 获取读者技术交流群入口、企业级 AI 落地复盘与作者联系通道；
 - 💬 **技术讨论与实践交流**：欢迎在 [`fde-platform` Discussions](https://github.com/aiworkdesign/fde-platform/discussions) 或 [`enterprise-fde-book` Discussions](https://github.com/aiworkdesign/enterprise-fde-book/discussions) 发起话题；
 - 📝 **书籍勘误与代码贡献**：欢迎提交 Issue 或 Pull Request 一起打磨企业级 AI 工程标准；
 - 🌟 如果这套底座与开源专著对你的团队有帮助，欢迎点亮仓库右上角的 **Star**！
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aiworkdesign/.github/main/profile/wechat_oa_aiworkdesign_qr.png" alt="微信公众号 AI工作重构 二维码" width="200" />
+  <br />
+  <sub>微信扫码关注个人公众号 <strong>AI工作重构</strong>（ID：<code>aiworkdesign</code>），后台回复 <code>FDE</code> 交流与联系</sub>
+</p>
